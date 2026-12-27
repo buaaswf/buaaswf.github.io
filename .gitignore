@@ -1,3 +1,5 @@
 _site/
-push.sh
+__pycache__/
+*.pyc
 .DS_Store
+.env

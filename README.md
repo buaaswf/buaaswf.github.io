@@ -1,72 +1,50 @@
+# Wenfeng Song · 宋文凤个人科研成果网站
 
-<h1 align="center">
-AcadHomepage
-</h1>
+响应式中英双语个人学术主页，使用纯静态 HTML / CSS / JavaScript，可部署到 GitHub Pages，无需服务器或编译框架。
 
-<div align="center">
+## 初始成果库（2026-12-27）
+- 98 条已整理公开题录，包括期刊、会议、预印本和更正记录；基于 DBLP、OpenAlex、出版商和机构公开题录交叉整理。
+- 79 条论文有 OpenAlex 引用次数；另有 1 条机构页面提供的 Scopus 引用数（单独标注）。缺失不视为 0，独立来源不混加。
+- 24 篇论文有原始论文配图，21 篇有已核实的项目主页或代码链接。未归档的图片和链接不会虚构。
+- Google Scholar 账号：BDfZbbEAAAAJ。完整 Scholar 清单未能直接读取；初始数据不声称与 Scholar 完全相同。可使用作者导出文件进行补全。
 
-[![](https://img.shields.io/github/stars/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/forks/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/issues/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/license/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io/blob/main/LICENSE)  | [中文文档](./docs/README-zh.md) 
-</div>
+## 部署到 GitHub Pages（推荐 GitHub Actions）
+1. 解压 ZIP。在 GitHub 创建个人主页仓库，例如 `buaaswf.github.io`（使用自己的 GitHub 用户名），或在现有网站仓库中备份原有内容后更新。本版本文件直接位于仓库根目录；包括隐藏的 `.github/workflows/academic-pages.yml` 和 `.nojekyll`。
+2. 提交到默认分支 main（也支持 master）。在仓库 Settings → Pages → Build and deployment → Source 选择 **GitHub Actions**。
+3. 确认 Actions 已启用，并允许工作流根据仓库规则写入提交内容。受保护分支可能需要管理员允许机器人写入或改为 PR 模式。
+4. 仓库 Actions 中打开 **Update bibliography and deploy academic homepage**，点击 **Run workflow**。也可以先 push 到 main/master 触发不联网的数据构建及部署。
+5. 当 GitHub Actions 成功结束后，Settings → Pages 会显示网站地址。个人站一般为 `https://<用户名>.github.io/`，项目站一般为 `https://<用户名>.github.io/<仓库名>/`。
+6. 默认每周五 UTC 01:20（北京时间 09:20）尝试自动更新，可在 workflow 文件修改 cron。GitHub 的实际调度可能延迟；公开仓库长期无活动时需按 GitHub 规则重新启用调度。
 
-<p align="center">A Modern and Responsive Academic Personal Homepage</p>
+GitHub 文档： https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
 
-<p align="center">
-    <br>
-    <img src="docs/screenshot.png" width="100%"/>
-    <br>
-</p>
+## 自动更新机制
+- `scripts/update_publications.py` 查询 OpenAlex 官方 API，用 DOI 或精确题名匹配现有论文，更新 OpenAlex 被引次数。新成果须同时满足 **OpenAlex 与 DBLP DOI 和标题一致，且作者身份和合作作者/单位证据相符** 方自动加入。
+- 不确定的记录保存到 `data/new-publication-candidates.json`，由作者审核，绝不自动在网站上发布；可核实后复制到 `data/publications-curated.json`。该文件不进入部署产物，但公开仓库本身可见，请勿在审核文件中附私人资料。
+- 工作流失败时保留上一次已发布版本，不将 API 请求失败当作 0 引用。自动同步**不抓取 Google Scholar**，也不会自动下载原论文配图或猜测代码链接。
+- OpenAlex 有访问额度与鉴权要求，可在 OpenAlex 注册 API key，在 GitHub 仓库 Settings → Secrets and variables → Actions → New repository secret 添加 `OPENALEX_API_KEY`。不要将 API key 放进代码。
+- 初始快照已构建，但未在您的 GitHub 账户实际部署或执行网络更新。作者完成 GitHub 设置后才会生效。
 
-Some examples:
-- [Demo Page](https://rayeren.github.io/acad-homepage.github.io/)
-- [Personal Homepage of the author](https://rayeren.github.io/)
+OpenAlex API 文档： https://docs.openalex.org/
 
-## Key Features
-- **Automatically update google scholar citations**: using the google scholar crawler and github action, this REPO can update the author citations and publication citations automatically.
-- **Support Google analytics**: you can trace the traffics of your homepage by easy configuration.
-- **Responsive**: this homepage automatically adjust for different screen sizes and viewports.
-- **Beautiful and Simple Design**: this homepage is beautiful and simple, which is very suitable for academic personal homepage.
-- **SEO**: search Engine Optimization (SEO) helps search engines find the information you publish on your homepage easily, then rank it against similar websites.
+## 导入 Google Scholar 完整论文清单与引用情况
+从您自己的 Google Scholar 个人主页选择论文并导出 BibTeX（若有完整 CSV 也可以导入）。BibTeX 通常**不包含逐篇引用次数**，需要另外从个人主页整理引用数，填入 `data/scholar-import-template.csv` 的 `google_scholar_citations` 列。保留导出日期。
+```bash
+python scripts/import_scholar.py /path/to/scholar.bib --as-of 2026-12-27 --complete
+python scripts/import_scholar.py /path/to/scholar-citations.csv --as-of 2026-12-27
+```
+仅当导出确实涵盖全部论文时使用 `--complete`。脚本按 DOI 或归一化题名匹配现有记录，合并新题录并将 Scholar 引用数存到独立 JSON；不覆盖已核验的图片、项目链接或 OpenAlex 引用。手工再次导入可更新 Scholar 数值。若题名与 DOI 有版本差异，需检查并手工合并；导入后网站保留其他已核验题录，不删除公开成果库中额外记录。
 
-## Quick Start
-
-1. Fork this REPO and rename to `USERNAME.github.io`, where `USERNAME` is your github USERNAME.
-1. Configure the google scholar citation crawler:
-    1. Find your google scholar ID in the url of your google scholar page (e.g., https://scholar.google.com/citations?user=SCHOLAR_ID), where `SCHOLAR_ID` is your google scholar ID.
-    1. Set GOOGLE_SCHOLAR_ID variable to your google scholar ID in `Settings -> Secrets -> Actions -> New repository secret` of the REPO website with `name=GOOGLE_SCHOLAR_ID` and `value=SCHOLAR_ID`.
-    1. Click the `Action` of the REPO website and enable the workflows by clicking *"I understand my workflows, go ahead and enable them"*. This github action will generate google scholar citation stats data `gs_data.json` in `google-scholar-stats` branch of your REPO. When you update your main branch, this action will be triggered. This action will also be trigger 08:00 UTC everyday.
-1. Generate favicon using [favicon-generator](https://redketchup.io/favicon-generator) and download all generated files to `REPO/images`.
-1. Modify the configuration of your homepage `_config.yml`:
-    1. `title`: the title of your homepage
-    1. `description`: the description of your homepage
-    1. `repository`: USER_NAME/REPO_NAME  
-    1. `google_analytics_id` (optional): google analytics ID
-    1. SEO Related keys (optional): get these keys from search engine consoles (e.g. Google, Bing and Baidu) and paste here.
-    1. `author`: the author information of this homepage, including some other websites, emails, city and univeristy.
-    1. More configuration details are described in the comments.
-1. Add your homepage content in `_pages/about.md`.
-    1. You can use html+markdown syntax just same as jekyll.
-    1. You can use a `<span>` tag with class `show_paper_citations` and attribute `data` to display the citations of your paper. Set the data to the google scholar paper ID. For
-        ```html
-        <span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span>
-        ``` 
-        > Q: How to get the google scholar paper ID?   
-        > A: Enter your google scholar homepage and click the paper name. Then you can see the paper ID from `citation_for_view=XXXX`, where `XXXX` is the required paper ID.
-1. Your page will be published at `https://USERNAME.github.io`.
-
-## Debug Locally
-
-1. Clone your REPO to local using `git clone`.
-1. Install Jekyll building environment, including `Ruby`, `RubyGems`, `GCC` and `Make` following [the installation guide](https://jekyllrb.com/docs/installation/#requirements).
-1. Run `bash run_server.sh` to start Jekyll livereload server.
-1. Open http://127.0.0.1:4000 in your browser.
-1. If you change the source code of the website, the livereload server will automatically refresh.
-1. When you finish the modification of your homepage, `commit` your changings and `push` to your remote REPO using `git` command.
-
-# Acknowledges
-
-- AcadHomepage incorporates Font Awesome, which is distributed under the terms of the SIL OFL 1.1 and MIT License.
-- AcadHomepage is influenced by the github repo [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes), which is distributed under the MIT License.
-- AcadHomepage is influenced by the github repo [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io), which is distributed under the MIT License.
+## 数据与论文原图
+- `data/publications-curated.json`：维护题录、作者、年份、期刊会议、DOI、项目、代码、原图地址和来源；其中 topic 使用 motion/avatar/scene/embodied/vision/medical/other。
+- `data/publications-auto.json`：经交叉验证自动加入的成果；`data/citations-openalex.json`、`data/citations-scholar.json`、`data/citations-other.json` 分别存不同来源引用快照。
+- `assets/images/`：论文原图和个人照片；添加原图时在相应条目设置 `image`、`imageSource`、`imageCaption`，支持放大查看和来源链接。原图版权归原作者及出版方所有；作者发布网站前请确认公开展示权限。
+- `assets/data.js`：个人简介、研究方向、新闻、基金、荣誉、教育与培养。
+- `scripts/build_publications.py`：生成 `assets/publications.generated.js`，不直接改生成文件。
+- 本地无需网络的预览：
+```bash
+python scripts/build_publications.py
+python -m http.server 8000
+```
+访问 http://localhost:8000/，或者双击 index.html。中文页面可点右上角中文（或追加 ?lang=zh）。
+- 单文件 HTML 是静态快照，便于离线浏览；不会自行更新。需要自动更新请部署完整 ZIP。
