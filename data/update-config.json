@@ -1,0 +1,52 @@
+{
+  "openalex_author_id": "A5064016745",
+  "orcid": "0000-0002-5101-1071",
+  "dblp_pid": "47/8351",
+  "scholar_id": "BDfZbbEAAAAJ",
+  "trusted_coauthors": [
+    "Shuai Li",
+    "Aimin Hao",
+    "Xia Hou",
+    "Hong Qin",
+    "Xinyu Zhang",
+    "Yuting Guo",
+    "Xingliang Jin",
+    "Yang Gao",
+    "Yiming Jiang",
+    "Chenglizhao Chen",
+    "Ning Li"
+  ],
+  "trusted_affiliation_fragments": [
+    "Beijing Information Science",
+    "Beihang",
+    "Beijing University of Aeronautics"
+  ],
+  "auto_publish_cross_verified": true,
+  "excluded_dois": [
+    "10.1002/sdtp.17838",
+    "10.1002/sdtp.18049",
+    "10.1007/978-3-642-26001-8_87",
+    "10.1007/s00253-013-5105-5",
+    "10.1007/s10064-023-03178-4",
+    "10.1109/icieem.2011.6035446",
+    "10.1186/s40798-025-00907-9",
+    "10.2991/iccia-16.2016.70",
+    "10.3389/fmicb.2025.1602633",
+    "10.3389/fnut.2022.997151",
+    "10.3390/healthcare11040623"
+  ],
+  "excluded_titles": [
+    "An improved genetically modified Escherichia coli biosensor for amperometric tetracycline measurement",
+    "Biochar combined with organic and inorganic fertilizers promoted the rapeseed nutrient uptake and improved the purple soil quality",
+    "Effects of Maturation Stage on Physical Fitness in Youth Male Team Sports Players After Plyometric Training: A Systematic Review and Meta-Analysis",
+    "Effects of Velocity-Based versus Percentage-Based Resistance Training on Explosive Neuromuscular Adaptations and Anaerobic Power in Sport-College Female Basketball Players",
+    "Geotechnical properties of the South China Sea soft soil: a comparative study with the soils from Bohai Sea and Yellow Sea",
+    "Multi Laser Displacement Sensors Based Three-dimensional Pavement Measuring Technology",
+    "Organic material mulching regulated core microbial groups to promote soil carbon and nitrogen cycling and improve faba bean productivity under a triple-cropping system in purple soil hilly region of southwest China",
+    "P‐218: Research on Improving the Performance and Immersion of Flexible Transparent AMOLED",
+    "P‐34: The Effect Analysis of Display Quality According to the AMOLED Pixel Arrangement",
+    "Research on the triangle distribution model based on third-party logistics alliance",
+    "Study on the Triangulation Network of Collaboration Distribution Based on Improved ACO",
+    "W2745157851"
+  ]
+}

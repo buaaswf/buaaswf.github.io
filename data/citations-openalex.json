@@ -1,0 +1,476 @@
+{
+  "chenzsslsp26": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1145/3815115"
+  },
+  "jiangslh26": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1609/aaai.v40i7.37463"
+  },
+  "dynavatar": {
+    "count": 10,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tvcg.2025.3640423"
+  },
+  "fcmd": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tvcg.2026.3677594"
+  },
+  "song6827458fine": {
+    "count": 0,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.2139/ssrn.6827458"
+  },
+  "flexmotion": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tpami.2026.3722736"
+  },
+  "hf-human": {
+    "count": 4,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tvcg.2025.3623198"
+  },
+  "jiangtslalhl26": {
+    "count": 2,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/978-3-032-37350-2_16"
+  },
+  "songzzjhhhl26": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1609/aaai.v40i3.37188"
+  },
+  "maskscene": {
+    "count": 0,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tvcg.2026.3658429"
+  },
+  "wenwssfzs26": {
+    "count": 0,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/978-3-032-38085-2_32"
+  },
+  "guolsh26": {
+    "count": 0,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1016/j.bspc.2026.109639"
+  },
+  "shi2026vac": {
+    "count": 0,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1145/3767308.3834988"
+  },
+  "attridiffuser": {
+    "count": 75,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1016/j.patcog.2025.111447"
+  },
+  "ctrlavatar": {
+    "count": 4,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1609/aaai.v39i7.32747"
+  },
+  "chenmslhq25": {
+    "count": 6,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tpami.2024.3516874"
+  },
+  "talkingstyle": {
+    "count": 127,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tvcg.2024.3409568"
+  },
+  "songcsf25": {
+    "count": 21,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tcsvt.2025.3541588"
+  },
+  "wangszlwh25": {
+    "count": 0,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/978-981-95-7195-6_1"
+  },
+  "lu2024multi": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/cisce62493.2024.10653047"
+  },
+  "zhanghqs24": {
+    "count": 34,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/s10664-024-10553-6"
+  },
+  "centerformer": {
+    "count": 152,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tmm.2024.3428349"
+  },
+  "songzglhq24": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/s11263-023-01888-6"
+  },
+  "ligsllhq24": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1111/cgf.15208"
+  },
+  "songlcxhq24": {
+    "count": 44,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1016/j.patcog.2023.110071"
+  },
+  "facial": {
+    "count": 125,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tvcg.2024.3456213"
+  },
+  "0018s0yxh024": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/bibm62325.2024.10822013"
+  },
+  "lvwsh24": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/978-981-97-5609-4_18"
+  },
+  "wanggslh24": {
+    "count": 0,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/vrw62533.2024.00265"
+  },
+  "hoianimator": {
+    "count": 55,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/cvpr52733.2024.00083"
+  },
+  "songcllhq24": {
+    "count": 12,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tmm.2023.3324835"
+  },
+  "limmaa": {
+    "count": 0,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.2139/ssrn.4862971"
+  },
+  "limulti": {
+    "count": 0,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/iceiec61773.2024.10561771"
+  },
+  "shen2024panoramic": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/ccai61966.2024.10603027"
+  },
+  "abs-2407-03040": {
+    "count": 9,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.48550/arxiv.2407.03040"
+  },
+  "songlwsc24": {
+    "count": 37,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tip.2023.3341332"
+  },
+  "songlwh24": {
+    "count": 2,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/vrw62533.2024.00155"
+  },
+  "affordance": {
+    "count": 28,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1609/aaai.v38i6.28451"
+  },
+  "chenssgj23": {
+    "count": 55,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tcsvt.2022.3203421"
+  },
+  "songhlcgwshh23": {
+    "count": 28,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tmm.2022.3205456"
+  },
+  "dkg": {
+    "count": 34,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/s11263-023-01839-1"
+  },
+  "songjdgh23": {
+    "count": 0,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/icip49359.2023.10222886"
+  },
+  "finestyle": {
+    "count": 38,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tvcg.2023.3320216"
+  },
+  "graph-diffusion": {
+    "count": 42,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tpami.2023.3238411"
+  },
+  "shichsh23": {
+    "count": 7,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/icip49359.2023.10222223"
+  },
+  "lillshq23": {
+    "count": 22,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1016/j.patcog.2022.109072"
+  },
+  "st2m": {
+    "count": 19,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/iccv51070.2023.00871"
+  },
+  "houss23": {
+    "count": 0,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/icip49359.2023.10222631"
+  },
+  "songzglwwh23": {
+    "count": 2,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/vrw58643.2023.00276"
+  },
+  "gaobpsh23": {
+    "count": 2,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/vrw58643.2023.00189"
+  },
+  "ligpshxq22": {
+    "count": 45,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/jbhi.2022.3141773"
+  },
+  "yislh22": {
+    "count": 3,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/s11432-021-3279-y"
+  },
+  "songsyc22": {
+    "count": 81,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tip.2022.3205747"
+  },
+  "songzygghh22": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/icip46576.2022.9897866"
+  },
+  "songwghh22": {
+    "count": 11,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/ismar-adjunct57072.2022.00092"
+  },
+  "denglxslhq21": {
+    "count": 326,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tip.2020.3045636"
+  },
+  "lisfshzq21": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/s11263-021-01497-1"
+  },
+  "0001sshq21": {
+    "count": 20,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1016/j.patcog.2021.108116"
+  },
+  "songlchzq20": {
+    "count": 31,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tip.2019.2953587"
+  },
+  "songllhzq20": {
+    "count": 27,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/tmm.2019.2941776"
+  },
+  "songlchzq20-crossviewcontextualrelat": {
+    "count": 12,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/wacv45572.2020.9093382"
+  },
+  "lisfshzq20": {
+    "count": 10,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/s11263-020-01349-4"
+  },
+  "lipsgyhq20": {
+    "count": 29,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/isbi45749.2020.9098741"
+  },
+  "song0glhqz20": {
+    "count": 7,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/978-3-030-37731-1_62"
+  },
+  "lislhq20": {
+    "count": 15,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.5244/c.34.9"
+  },
+  "lifshq19": {
+    "count": 8,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/s11390-019-1924-x"
+  },
+  "lisshq19": {
+    "count": 5,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/ictai.2019.00-97"
+  },
+  "ligsphzq19": {
+    "count": 10,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/bibm47256.2019.8983297"
+  },
+  "songllqzzh19": {
+    "count": 177,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/jbhi.2018.2852718"
+  },
+  "li2019segmentation": {
+    "count": 3,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/csci49370.2019.00193"
+  },
+  "wangslswp18": {
+    "count": 6,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.3390/s18061906"
+  },
+  "liulslqh18": {
+    "count": 6,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/978-3-030-01418-6_74"
+  },
+  "gao2018computer": {
+    "count": 70,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1002/hed.25049"
+  },
+  "lisqh18": {
+    "count": 48,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1016/j.patcog.2018.03.035"
+  },
+  "wang0sqzh18": {
+    "count": 33,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/icip.2018.8451085"
+  },
+  "yi2017novel": {
+    "count": 10,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1109/icvrv.2017.00038"
+  },
+  "wangs0pmlzl15": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/978-3-319-29965-5_12"
+  },
+  "wangs0cpmhml14": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/978-3-319-13410-9_4"
+  },
+  "wangswcpmhml14": {
+    "count": 1,
+    "source": "OpenAlex",
+    "asOf": "2026-12-27",
+    "url": "https://openalex.org/works?filter=doi:https://doi.org/10.1007/978-3-319-13692-9_17"
+  }
+}
