@@ -32,8 +32,8 @@ const grants = [
 {year:'2022–',en:'Beijing Natural Science Foundation',zh:'北京市自然科学基金项目',detailEn:'Virtual reality and artificial intelligence for medical training',detailZh:'虚拟现实与医学训练领域研究',roleEn:'Principal Investigator',roleZh:'项目负责人'}
 ];
 const honors = [
-{year:'2024',en:'First Prize, Science and Technology Award for Innovation Technology, China Simulation Federation',zh:'中国仿真学会科技奖创新技术一等奖',detailEn:'Co-recipient (2/15; CV record)',detailZh:'共同完成人（排名 2/15；个人简历记录）'},
-{year:'',en:'Academic and professional service',zh:'学术与专业服务',detailEn:'Professional committee member in computer graphics, virtual reality and 3D vision communities (CV record).',detailZh:'CAD&CG、CCF VR&V、3DV 等相关专业委员会成员（个人简历记录）。'}
+{year:'2024',en:'First Prize, Science and Technology Award for Innovation Technology, China Simulation Federation',zh:'中国仿真学会科技奖创新技术一等奖',detailEn:'Co-recipient (2/15)',detailZh:'共同完成人（排名 2/15）'},
+{year:'',en:'Academic and professional service',zh:'学术与专业服务',detailEn:'Professional committee member in computer graphics, virtual reality and 3D vision communities.',detailZh:'CAD&CG、CCF VR&V、3DV 等相关专业委员会成员。'}
 ];
 const education = [
 {date:'2020–present',dateZh:'2020–至今',en:'Associate Professor, School of Computer Science, BISTU',zh:'北京信息科技大学计算机学院',detailEn:'Research and graduate supervision',detailZh:'科研与研究生培养'},
