@@ -6,7 +6,6 @@ const profile = {
   scholar:'https://scholar.google.com/citations?user=BDfZbbEAAAAJ',
   github:'https://github.com/buaaswf', orcid:'https://orcid.org/0000-0002-5101-1071',
   original:'https://buaaswf.github.io/',
-  cv:'https://jsjxy.bistu.edu.cn/docs/2026-03/0d628d08699c41ec9d0ead6710a0262c.pdf',
   biography:{
     en:'I am an Associate Professor at the School of Computer Science, Beijing Information Science & Technology University. My research explores intelligent 3D and 4D digital humans, with a focus on controllable human motion generation, human–scene interaction, 3D reconstruction, and physics-aware embodied intelligence. I also work on the intersection of virtual reality and medicine, particularly digital patients and medical simulation.',
     zh:'我是北京信息科技大学计算机学院副教授、硕士生导师，主要围绕智能三维与四维数字人开展研究，关注可控人体动作生成、人–场景交互、三维重建及物理约束具身智能，并致力于虚拟现实与医学的交叉研究，尤其是数字患者与医学仿真。'
